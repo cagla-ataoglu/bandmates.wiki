@@ -6,7 +6,7 @@ For local development the application micro services are run using a combination
 Production runs on aws.
 
 ### Technology Stack
-- Python
+- Python - Cherrypy
 - Docker
 - AWS
 - LocalStack
