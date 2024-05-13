@@ -1,6 +1,7 @@
 # API documentation of microservices
 - [auth](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#auth)
-- 
+- [profile](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#profile)
+- [post](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#post)
 
 ### update_looking_for_members
 **Request:**
@@ -144,4 +145,62 @@ prefix: the search query
 **Response:**
 ```
 profiles: profiles with the given prefix in their username
+```
+
+***
+
+## Post
+### create_post
+**Request:**
+```
+content: the image or video to be uploaded
+description: description to be added to the post
+```
+**Response:**
+```
+post: the created post
+```
+### get_post_by_id
+**Request:**
+```
+post_id: id of the post
+```
+**Response:**
+```
+post: the post with the given id
+```
+### download_post_content
+**Request:**
+```
+post_id: id of the post
+```
+**Response:**
+```
+content: the content of the post with the given id
+```
+### display_posts
+**Response:**
+```
+posts: all posts in the database
+```
+### clear_all_posts
+### delete_post
+**Request:**
+```
+post_id: id of the post
+```
+### edit_post_description
+**Request:**
+```
+post_id: id of the post
+description: new description
+```
+### get_posts_by_usernames
+**Request:**
+```
+usernames: list of usernames
+```
+**Response:**
+```
+posts: posts from users with the given usernames
 ```
