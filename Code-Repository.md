@@ -1,4 +1,4 @@
-### Repository Structure
+# Repository Structure
 - **`<service-name>-service`**: Contains micro service and test file for the micro service.
 - **`/src`**: Contains all source code files for the frontend of the project.
 - **`README.md`**: Provides an introduction to the project, setup instructions, and other essential information.
@@ -6,7 +6,7 @@
   - **Feature branches**: `feature/<feature-name>`
   - **Bugfix branches**: `bugfix/<bug-name>`
 
-### Version Control Practices
+# Version Control Practices
 - **Commit Messages**:
   - Begin with a capital letter.
   - Include a concise description of changes made.
