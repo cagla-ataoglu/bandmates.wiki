@@ -1,5 +1,5 @@
 # API documentation of microservices
-- auth
+- [auth](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#auth)
 - profile
 - post
 - gig
