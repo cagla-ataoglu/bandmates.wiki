@@ -244,3 +244,56 @@ update_data: the gig data to be updated
 ```
 gig_id: id of the gig
 ```
+
+## Follow
+### signup
+**Request:**
+```
+username: must be an unique string
+password: must be over 8 characters and include an uppercase letter, a lowercase letter, a number and a symbol
+email: must be a valid email address
+```
+### send_follow_request
+**Request:**
+```
+follower: an existing user's username
+following: an existing user's username
+```
+### get_follow_requests
+**Request:**
+```
+username: username of the user
+```
+**Response:**
+```
+requests: a list of the follow requests belonging to user
+```
+### create_follow
+**Request:**
+```
+follower: an existing user's username
+following: an existing user's username
+```
+### delete_follow
+**Request:**
+```
+follower: an existing user's username
+following: an existing user's username
+```
+### get_followings
+**Request:**
+```
+username: username of the user
+```
+**Response:**
+```
+followings: a list of usernames being followed by the given user
+```
+### get_followers
+**Request:**
+```
+username: username of the user
+```
+**Response:**
+```
+followers: a list of usernames who are following the given user.
