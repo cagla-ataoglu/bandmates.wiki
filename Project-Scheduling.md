@@ -1,5 +1,3 @@
-# Project Scheduling
-
 ## Overview
 As part of the project requirement, we used an adapted Scrum methodology. The process was applied throughout the project lifecycle to efficiently manage tasks, track progress and deliver value incrementally. 
 
