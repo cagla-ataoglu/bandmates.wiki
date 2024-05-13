@@ -245,6 +245,8 @@ update_data: the gig data to be updated
 gig_id: id of the gig
 ```
 
+***
+
 ## Follow
 ### signup
 **Request:**
