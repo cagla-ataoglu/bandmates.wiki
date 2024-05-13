@@ -6,17 +6,6 @@
 - [follow](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#follow)
 - [message](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#message)
 
-### update_looking_for_members
-**Request:**
-```
-username: username of the band
-looking_for_members: boolean flag
-```
-- post
-- gig
-- follow
-- message
-
 ***
 
 ## Auth
