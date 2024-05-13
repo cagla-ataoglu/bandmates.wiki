@@ -248,13 +248,6 @@ gig_id: id of the gig
 ***
 
 ## Follow
-### signup
-**Request:**
-```
-username: must be an unique string
-password: must be over 8 characters and include an uppercase letter, a lowercase letter, a number and a symbol
-email: must be a valid email address
-```
 ### send_follow_request
 **Request:**
 ```
