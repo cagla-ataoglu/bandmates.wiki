@@ -1,7 +1,7 @@
 # API documentation of microservices
 - [auth](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#auth)
-- [profile]()
-- [post]()
+- [profile](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#profile)
+- [post](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#post)
 
 ### update_looking_for_members
 **Request:**
@@ -203,5 +203,4 @@ usernames: list of usernames
 **Response:**
 ```
 posts: posts from users with the given usernames
-```
 ```
