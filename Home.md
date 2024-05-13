@@ -12,10 +12,10 @@ You'll find everything you need to know right here about **BandMates**.
 So what are you waiting for? Groove now with BandMates!
 
 ## Sections
-- [Project Overview](./Project-Overview.md): Learn about the purpose and goals of our project.
-- [Project-Architecture](./Architecture.md): Explore the design and structure of our software.
-- [Project-Scheduling](./Architecture.md): Understand how we managed tasks and scheduled sprints.
+- [Project Overview](https://github.com/cagla-ataoglu/bandmates/wiki/Project-Overview): Learn about the purpose and goals of our project.
+- [Project-Architecture](https://github.com/cagla-ataoglu/bandmates/wiki/Project-Architecture): Explore the design and structure of our software.
+- [Project-Scheduling](https://github.com/cagla-ataoglu/bandmates/wiki/Project-Scheduling): Understand how we managed tasks and scheduled sprints.
 - [Setup and Installation](./Setup-and-Installation.md): Get started with setting up your development environment.
-- [API Documentation](./API-Documentation.md): Access our documentation for our API.
-- [CI/CD](CI-CD.md): Learn about our Continuous Integration and Continuous Deployment processes.
-- [Unit Testing](./unit-testing.md): Get to know more on how we implemented tests for our project.
+- [API Documentation](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation): Access our documentation for our API.
+- [CI/CD](https://github.com/cagla-ataoglu/bandmates/wiki/CI-CD): Learn about our Continuous Integration and Continuous Deployment processes.
+- [Unit Testing](https://github.com/cagla-ataoglu/bandmates/wiki/Unit-testing): Get to know more on how we implemented tests for our project.
