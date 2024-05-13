@@ -39,6 +39,7 @@ Each team member was assigned to tasks based on their responsibilities, ensuring
 
 
 ## Project Timeline
-Report a timeline that gives an overview of the development. You can use a Gantt chart or other visualization tools to illustrate the timeline.
+The timeline of the project is as follows:
 
+![Project Timeline](./img/project-timeline.png)
 
