@@ -11,3 +11,4 @@ Production runs on aws.
 - AWS
 - LocalStack
 - Vite
+- Sphinx
