@@ -14,7 +14,7 @@ Additionally, the team utilized Trello to categorize tasks in an organizational 
 The features and functionalities needed for each microservice were defined more in-depth on a shared document during the initial phase of the project's first sprint. Each member has specified the needs and assigned their own tasks. Below is a screenshot of the requirements planning for the project:
 
 <div style="text-align:center;">
-    <img src="./img/initial_planning.png" alt="Initial Planning" width="300">
+    <img src="./img/initial_planning.png" alt="Initial Planning" width="400">
 </div>
 
 
