@@ -42,3 +42,99 @@ access_token: the authentication token
 old_password: the correct old password
 new_password: the new password, subject to the same limits as the old one
 ```
+
+***
+
+## Profile
+### create_musician_profile
+**Request:**
+```
+username: username of the new user
+display_name: display name of the user
+location: location of the user
+```
+### create_band_profile
+**Request:**
+```
+username: username of the new user
+display_name: display name of the user
+location: location of the user
+```
+### get_profile
+**Request:**
+```
+username: username of the user
+```
+**Response:**
+```
+profile: profile of the user with the given username
+```
+### update_display_name
+**Request:**
+```
+username: username of the user
+display_name: new display name
+```
+### update_location
+**Request:**
+```
+username: username of the user
+location: new location
+```
+### add_genre
+**Request:**
+```
+username: username of the user
+genre: new genre
+```
+### remove_genre
+**Request:**
+```
+username: username of the user
+genre: genre to be removed
+```
+### add_instrument
+**Request:**
+```
+username: username of the musician
+instrument: new instrument
+```
+### remove_instrument
+**Request:**
+```
+username: username of the musician
+instrument: instrument to be removed
+```
+### add_member
+**Request:**
+```
+username: username of the band
+genre: new member
+```
+### remove_member
+**Request:**
+```
+username: username of the band
+genre: member to be removed
+```
+### update_looking_for_gigs
+**Request:**
+```
+username: username of the musician
+looking_for_gigs: boolean flag
+```
+### update_looking_for_members
+**Request:**
+```
+username: username of the band
+looking_for_members: boolean flag
+```
+### search_profiles_by_prefix
+**Request:**
+```
+prefix: the search query
+```
+**Response:**
+```
+profiles: profiles with the given prefix in their username
+```
