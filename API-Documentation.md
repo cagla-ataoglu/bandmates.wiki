@@ -1,6 +1,13 @@
 # API documentation of microservices
 - [auth](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#auth)
-- profile
+- 
+
+### update_looking_for_members
+**Request:**
+```
+username: username of the band
+looking_for_members: boolean flag
+```
 - post
 - gig
 - follow
