@@ -19,6 +19,3 @@ All of the backend key features should be implemented using micro services. <br>
 - Search for certain musician/band account and view their profile
 - Bands and musicians can follow each other
 - Bands can create gigs and look for new band members
-- Bands and musicians can message and have a conversation with each other
-<!-- - Groups can be created for people with shared interests to join (?) -->
-
