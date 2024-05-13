@@ -2,6 +2,7 @@
 - [auth](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#auth)
 - [profile](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#profile)
 - [post](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#post)
+- [gig](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#gig)
 
 ### update_looking_for_members
 **Request:**
@@ -203,4 +204,43 @@ usernames: list of usernames
 **Response:**
 ```
 posts: posts from users with the given usernames
+```
+
+***
+
+## Gig
+### post_gig
+**Request:**
+```
+gig_name: name of the gig
+date: date the gig will happen
+band_username: username of the band performing the gig
+venue: venue of the gig
+genre: main genre of the gig
+looking_for: instrument that the gig needs
+```
+### get_gig_postings
+**Response:**
+```
+posts: all gig postings
+```
+### get_gig
+**Request:**
+```
+gig_id: id of the gig
+```
+**Response**
+```
+gig: the gig with the given id
+```
+### update_gig
+**Request:**
+```
+gig_id: id of the gig
+update_data: the gig data to be updated
+```
+### delete_gig
+**Request:**
+```
+gig_id: id of the gig
 ```
