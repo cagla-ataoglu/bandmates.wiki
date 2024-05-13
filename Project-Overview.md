@@ -11,4 +11,5 @@ All of the backend key features should be implemented using micro services. <br>
 - Posting videos or images
 - Bands and musicians can follow each other
 - Bands can create gigs and look for new band members
-- Groups can be created for people with shared interests to join
+- Musicians can search for gigs that suit their availability and skills
+- Users can chat with each other
