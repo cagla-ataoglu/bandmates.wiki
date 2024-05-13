@@ -42,6 +42,6 @@ Each team member was assigned to tasks based on their responsibilities, ensuring
 The timeline of the project is as follows:
 
 <div style="text-align:center;">
-    <img src="./img/project-timeline.png" alt="Project Timeline" width="250">
+    <img src="./img/project-timeline.png" alt="Project Timeline" width="400">
 </div>
 
