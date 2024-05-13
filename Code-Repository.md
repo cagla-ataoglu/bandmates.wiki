@@ -10,7 +10,7 @@
 - **Commit Messages**:
   - Begin with a capital letter.
   - Include a concise description of changes made.
-  - Example: `Add login functiona for user authentication`
+  - Example: `Add login function for user authentication`
 
 - **Pull Request Guidelines**:
   - Provide a clear, detailed description of the changes and their impact.
