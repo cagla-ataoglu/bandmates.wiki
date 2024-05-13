@@ -292,3 +292,45 @@ username: username of the user
 **Response:**
 ```
 followers: a list of usernames who are following the given user.
+```
+
+***
+
+## Message
+### received_message
+**Request**
+```
+action: action to be taken. can be either join, leave, or message
+chat_id: id of the chat to be join, leave or send a message to
+username: username of the sender
+message: text content of the message
+```
+### create_chat
+**Request**
+```
+usernames: list of usernames of users to form the chat
+chat_name: name of the chat
+is_group: boolean flag, whether the chat is a group or not
+```
+**Response**
+```
+chat_id: id of the created chat
+```
+### get_user_chats
+**Request**
+```
+username: username of the user
+```
+**Response**
+```
+chats: list of chats that the user is a part of
+```
+### get_messages
+**Request**
+```
+chat_id: id of the chat
+```
+**Response**
+```
+messages: list of messages in the chat
+```
