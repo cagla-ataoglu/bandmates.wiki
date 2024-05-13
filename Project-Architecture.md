@@ -1,11 +1,11 @@
-### System Architecture
+# System Architecture
 
 ![Local](https://github.com/cagla-ataoglu/bandmates/assets/56263150/4dd0c448-fff3-4e26-b2e3-e5266e9046f3) 
 ![Production](https://github.com/cagla-ataoglu/bandmates/assets/56263150/13ac05b9-6456-4c87-a4ab-ae271ded061b)<br>
 For local development the application micro services are run using a combination of LocalStack and Docker.
 Production runs on AWS.
 
-### Technology Stack
+# Technology Stack
 - Python - Cherrypy: Cherrypy was selected for its blend of simplicity, performance, and user-friendliness. Beyond its ease of use, it provides robust tools for handling HTTP requests, sessions, and static files, making it an ideal choice for building our web application.
 - Docker: Docker was implemented to ensure seamless deployment across diverse environments, enhancing scalability and fostering collaborative development efforts.
 - AWS: Leveraging AWS brought scalability, reliability, and a suite of services crucial for our application’s development. Notably, services like EC2 for hosting, S3 for storage, and Cognito for user authentication played pivotal roles in shaping the application’s infrastructure.
