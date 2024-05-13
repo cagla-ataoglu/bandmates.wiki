@@ -7,15 +7,14 @@
   - **Bugfix branches**: `bugfix/<bug-name>`
 
 # Version Control Practices
-- **Commit Messages**:
-  - Begin with a capital letter.
-  - Include a concise description of changes made.
-  - Example: `Add login function for user authentication`
+## Commit Messages:
+- Include a concise description of changes made.
+- Example: `Add login function for user authentication`
 
-- **Pull Request Guidelines**:
-  - Provide a clear, detailed description of the changes and their impact.
-  - Assign for review to at least one team member.
+## Pull Request Guidelines:
+- Provide a clear, detailed description of the changes and their impact.
+- Assign for review to at least one team member.
 
-- **Branch Management Strategies**:
-  - Keep your branches short-lived. Merge feature and bugfix branches into the main branch as soon as the feature or fix is complete and tested.
+## Branch Management Strategies:
+- Keep your branches short-lived. Merge feature and bugfix branches into the main branch as soon as the feature or fix is complete and tested.
 
