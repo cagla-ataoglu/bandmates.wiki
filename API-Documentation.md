@@ -3,6 +3,8 @@
 - [profile](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#profile)
 - [post](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#post)
 - [gig](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#gig)
+- [follow](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#follow)
+- [message](https://github.com/cagla-ataoglu/bandmates/wiki/API-Documentation#message)
 
 ### update_looking_for_members
 **Request:**
